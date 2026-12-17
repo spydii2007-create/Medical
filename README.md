@@ -1,7 +1,7 @@
 # AI-Powered Self-Calibrating Infusion Pump – 3D Digital Twin
 
 **TECHgium Project:** *Self-Calibrating and Healing Medical Devices Using AI and Digital Twins*  
-**Platform:** Unity 6 (`6000.5.7f1`) with Universal Render Pipeline (URP) & TextMeshPro (`com.unity.ugui`)
+**Platform:** Unity 6 with Universal Render Pipeline (URP) & TextMeshPro 
 
 > **LABORATORY DEMONSTRATION DISCLAIMER:**  
 > This software is a laboratory prototype and simulation environment only. It is **not** a patient-connected medical device. All simulated pressure readings, drift trajectories, occlusion responses, and software calibration offsets are labelled as simulated and **never** control real medication delivery or an actual pump delivery-rate controller.
@@ -10,7 +10,7 @@
 
 ## 1. How to Open and Run the Prototype
 
-1. Open **Unity Hub** and open the project folder `c:\Medical` using **Unity 6 (`6000.5.7f1`)**.
+1. Open **Unity Hub** and open the project folder `c:\Medical` using **Unity 6 **.
 2. In the Unity **Project** window, open `Assets/Scenes/MainDashboard.unity`.
 3. Press the **Play** button in the Unity Editor toolbar.
 4. Observe the 3D Infusion Pump + Digital Twin projection on the left side of the viewport and the live monitoring dashboard on the right.
