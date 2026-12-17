@@ -1,0 +1,17 @@
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+Build/
+Builds/
+
+.vs/
+*.csproj
+*.sln
+*.user
+*.suo
+.vscode/

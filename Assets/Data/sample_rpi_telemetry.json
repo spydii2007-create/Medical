@@ -1,0 +1,10 @@
+{
+  "primary_pressure": 12.5,
+  "redundant_pressure": 12.0,
+  "reference_pressure": 12.0,
+  "twin_pressure": 12.0,
+  "temperature": 27.0,
+  "humidity": 55.0,
+  "drift_percent": 4.16,
+  "status": "DRIFT"
+}
